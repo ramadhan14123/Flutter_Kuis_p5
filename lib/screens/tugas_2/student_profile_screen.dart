@@ -59,7 +59,7 @@ class _StudentProfileScreenState extends State<StudentProfileScreen> {
 
     return Scaffold(
       appBar: ModernAppBar(
-        title: 'Tugas 2 - Profil Mahasiswa',
+        title: 'Profil Mahasiswa',
       ),
       body: Padding(
         padding: EdgeInsets.all(spacing),

@@ -39,6 +39,10 @@ class CustomBottomNavBar extends StatelessWidget {
               icon: Icon(Icons.phone_rounded),
               label: 'Kontak',
             ),
+            BottomNavigationBarItem(
+              icon: Icon(Icons.dashboard_rounded),
+              label: 'Dashboard',
+            ),
           ],
         );
       },

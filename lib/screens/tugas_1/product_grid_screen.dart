@@ -80,7 +80,7 @@ class _ProductGridScreenState extends State<ProductGridScreen> {
 
     return Scaffold(
       appBar: ModernAppBar(
-        title: 'Tugas 1 - Grid Produk',
+        title: 'Produk',
       ),
       body: Padding(
         padding: EdgeInsets.all(spacing),

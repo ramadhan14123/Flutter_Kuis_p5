@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'screens/tugas_1/product_grid_screen.dart';
 import 'screens/tugas_2/student_profile_screen.dart';
 import 'screens/tugas_3/contact_list_screen.dart';
+import 'screens/tugas_4/dashboard_screen.dart';
 import 'widgets/custom_bottom_nav_bar.dart';
 import 'providers/dark_mode_provider.dart';
 import 'utils/app_theme.dart';
@@ -50,6 +51,7 @@ class _HomePageState extends State<HomePage> {
     const ProductGridScreen(),
     const StudentProfileScreen(),
     const ContactListScreen(),
+    const DashboardScreen(),
   ];
 
   @override
